@@ -1,4 +1,7 @@
-# PDF Summarizer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="Summarizer: Summarise PDFs on your own machine with a Llama model in a Streamlit app." src=".github/readme/hero-light.svg">
+</picture>
 
 PDF Summarizer is an application that leverages the power of the LLAMA model to summarize PDF documents. The LLAMA model, which can be downloaded from [this link](https://huggingface.co/TheBloke/Llama-2-7B-Chat-GGUF/tree/main), provides advanced natural language processing capabilities for generating concise and informative summaries.
 
